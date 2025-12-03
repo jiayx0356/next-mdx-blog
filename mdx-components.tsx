@@ -1,12 +1,7 @@
 import React, { ComponentPropsWithoutRef } from 'react';
 import { highlight } from 'sugar-high';
 
-type HeadingProps = ComponentPropsWithoutRef<'h1'>;
-type ParagraphProps = ComponentPropsWithoutRef<'p'>;
-type ListProps = ComponentPropsWithoutRef<'ul'>;
-type ListItemProps = ComponentPropsWithoutRef<'li'>;
-type AnchorProps = ComponentPropsWithoutRef<'a'>;
-type BlockquoteProps = ComponentPropsWithoutRef<'blockquote'>;
+
 
 const components = {
   h1: (props: HeadingProps) => (
